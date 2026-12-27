@@ -48,10 +48,10 @@
 
 ### Evidence Screenshots
 #### 1. Email Headers & Extracted IOCs (`eioc.py`)
-![Email Headers and IOCs](screenshots/01-email-headers-ioc.jpg)
+![Email Headers and IOCs](screenshots/01-email-headers-ioc.png)
 
 #### 2. Suspicious Attachment SHA-256 Hashes
-![Attachment Hashes](screenshots/02-attachment-hashes.jpg)
+![Attachment Hashes](screenshots/02-attachment-hashes.png)
 
 #### 3. Static MalDoc (`oledump.py`) & PDF (`pdfid.py`) Analysis
 ![Static MalDoc and PDF Analysis](screenshots/03-static-maldoc-pdf.png)
